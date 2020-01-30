@@ -1,5 +1,7 @@
 Welcome to the robil3 wiki!
 
+# Changes done from Robil2
+
 all changes are done in src/Framework folder, mostly in these folders: robil2conf, robil2tf and loc. 
 
 These changes are related to the transition to Unity system and usage of SLAM (HECTOR)
